@@ -64,8 +64,7 @@ streamlit run app.py
 - Add date-range filters, CSV export and profit (cost price) tracking
 
 ## Screenshots
-![Dashboard](screenshots/inventory_sales_danalytics)
+![Dashboard](screenshots/inventory_sales_analytics.png)
 
 ## Author
 Vicky Kumar | [GitHub](https://github.com/kumarvicky90855-lgtm) | [LinkedIn](linkedin.com/in/vicky-kumar-23348231b)
->>>>>>> 637577b (Initial commit: Inventory and Sales Analytics with Streamlit dashboard)
